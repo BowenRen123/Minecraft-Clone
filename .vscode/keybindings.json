@@ -1,0 +1,12 @@
+[
+    {
+        "key": "shift+f6",
+        "command": "editor.action.rename",
+        "when": "editorTextFocus && editorHasRenameProvider && !editorReadonly"
+    },
+    {
+        "key": "shift+f6",
+        "command": "workbench.action.files.rename",
+        "when": "filesExplorerFocus && !inputFocus"
+    }
+]

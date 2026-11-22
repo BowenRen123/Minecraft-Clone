@@ -1,0 +1,13 @@
+bin/
+*.o
+*.obj
+*.d
+*.exe
+*.dll
+*.a
+*.lib
+imgui.ini
+.idea/
+runtime-check.txt
+runtime-error.txt
+baseline_before_omnidirectional_lights_*/

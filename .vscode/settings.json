@@ -1,0 +1,107 @@
+{
+    "files.associations": {
+        "*.vs": "glsl",
+        "*.fs": "glsl",
+        "*.gs": "glsl",
+        "*.vs.GLSL": "glsl",
+        "*.fs.GLSL": "glsl",
+        "*.gs.GLSL": "glsl",
+        "*.GLSL": "glsl"
+    },
+    "code-runner.runInTerminal": true,
+    "code-runner.executorMap": {
+        "cpp": "cmd /d /c \"\"$workspaceRoot\\run_game.bat\"\""
+    },
+    "workbench.colorTheme": "Dark Modern",
+    "editor.fontFamily": "DejaVu Sans Mono, Cascadia Mono, Consolas, 'Courier New', monospace",
+    "editor.fontSize": 14,
+    "editor.fontWeight": "500",
+    "editor.lineHeight": 20,
+    "editor.fontLigatures": false,
+    "editor.parameterHints.enabled": true,
+    "files.autoSaveDelay": 1000,
+    "editor.minimap.enabled": false,
+    "editor.renderLineHighlight": "line",
+    "editor.cursorBlinking": "solid",
+    "editor.bracketPairColorization.enabled": false,
+    "workbench.colorCustomizations": {
+        "editor.background": "#222222",
+        "editor.foreground": "#ebdbb2",
+        "editorLineNumber.foreground": "#928374",
+        "editorLineNumber.activeForeground": "#d5c4a1",
+        "editorCursor.foreground": "#fabd2f",
+        "editor.selectionBackground": "#504945",
+        "editor.lineHighlightBackground": "#292929",
+        "editorGutter.background": "#222222"
+    },
+    "editor.tokenColorCustomizations": {
+        "textMateRules": [
+            {
+                "scope": ["comment", "punctuation.definition.comment"],
+                "settings": { "foreground": "#928374", "fontStyle": "italic" }
+            },
+            {
+                "scope": ["constant", "support.constant", "constant.numeric", "constant.language"],
+                "settings": { "foreground": "#d3869b" }
+            },
+            {
+                "scope": ["storage"],
+                "settings": { "foreground": "#fb4934" }
+            },
+            {
+                "scope": ["storage.type", "storage.modifier"],
+                "settings": { "foreground": "#fe8019" }
+            },
+            {
+                "scope": ["string", "string.quoted", "string.entity", "constant.other.symbol"],
+                "settings": { "foreground": "#b8bb26" }
+            },
+            {
+                "scope": ["keyword", "keyword.control"],
+                "settings": { "foreground": "#fb4934" }
+            },
+            {
+                "scope": ["keyword.operator"],
+                "settings": { "foreground": "#8ec07c" }
+            },
+            {
+                "scope": ["meta.type.name", "meta.return.type", "meta.return-type", "entity.name.type", "entity.name.class", "support.type", "support.class"],
+                "settings": { "foreground": "#fabd2f" }
+            },
+            {
+                "scope": ["entity.name.function", "entity.name.function.static", "support.function"],
+                "settings": { "foreground": "#CDD24B" }
+            },
+            {
+                "scope": ["entity.name.function.function-call"],
+                "settings": { "foreground": "#CDD24B" }
+            },
+            {
+                "scope": ["support.function.builtin"],
+                "settings": { "foreground": "#CDD24B" }
+            },
+            {
+                "scope": ["variable.parameter", "variable.name", "variable.other", "variable"],
+                "settings": { "foreground": "#83a598" }
+            }
+        ]
+    },
+    "editor.semanticTokenColorCustomizations": {
+        "enabled": true,
+        "rules": {
+            "constant.builtin": "#d3869b",
+            "property": "#83a598",
+            "parameter": "#83a598",
+            "variable": "#83a598",
+            "function": "#CDD24B",
+            "function.defaultLibrary": "#CDD24B",
+            "method": "#CDD24B",
+            "type": "#fabd2f",
+            "class": "#fabd2f",
+            "struct": "#fabd2f",
+            "enum": "#fabd2f",
+            "macro": "#fe8019"
+        }
+    },
+    "cmake.sourceDirectory": "C:/Users/bowen/OneDrive/Documenti/New_folder/MinecraftClone/include/glm"
+}
