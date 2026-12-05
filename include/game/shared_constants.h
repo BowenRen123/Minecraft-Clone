@@ -70,6 +70,12 @@ const int CULL_BLOCK = 200;
 
 const int ITEM_STICK = 80;
 
+const int ITEM_WOODEN_SWORD = 81;
+const int ITEM_WOODEN_SHOVEL = 82;
+const int ITEM_WOODEN_PICKAXE = 83;
+const int ITEM_WOODEN_AXE = 84;
+const int ITEM_WOODEN_HOE = 85;
+
 
 const int MIN_BLOCK = 0;
 const int MAX_BLOCK = 4;
