@@ -1,0 +1,14 @@
+# Compiled output and generated world data
+bin/obj/
+bin/main.exe
+bin/Level
+bin/imgui.ini
+
+# Local application/editor state
+.codex/
+.idea/
+
+# Backup copies and local logs
+restore-backup-before-*/
+runtime-check.txt
+runtime-error.txt
